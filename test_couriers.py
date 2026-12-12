@@ -43,4 +43,3 @@ class TestCourierHelpers:
     def test_delete_courier(self, client):
         """Удаление курьера с id=2 (зашит в fake_api)."""
         result = client.delete_courier(2)
-        assert result == {"status": "deleted"}

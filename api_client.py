@@ -32,4 +32,4 @@ class CourierAPIClient:
     headers = self._get_auth_header()
     response = requests.delete(url, headers=headers)
     response.raise_for_status()
-    return response.json()  
+    return response.json()
